@@ -79,6 +79,35 @@
   color: var(--win-muted);
 }
 
+/* The Regex chip marks the search mode beside the options button, as in
+   the app. */
+.pm-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  flex: none;
+  height: 2em;
+  padding: 0 0.8em;
+  border-radius: 1em;
+  font-size: 0.95em;
+  font-weight: 600;
+  color: var(--win-accent);
+  background: var(--win-accent-bg);
+}
+
+/* Heavier strokes match the app's dot-and-asterisk glyph at this size. */
+.pm-chip .ic {
+  width: 1.15em;
+  height: 1.15em;
+  stroke-width: 2.6;
+}
+
+.pm-chip .x {
+  width: 0.8em;
+  height: 0.8em;
+  stroke-width: 2.2;
+}
+
 /* Split the preview between clipped history rows and selected-item details. */
 .pm-body {
   display: grid;
