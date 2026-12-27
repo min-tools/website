@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="netmin/netmin.css">
 <link rel="stylesheet" href="keymin/keymin.css">
 <link rel="stylesheet" href="agemin/agemin.css">
+<link rel="stylesheet" href="passmin/passmin.css">
 <link rel="stylesheet" href="paletmin/paletmin.css">
 <link rel="stylesheet" href="home.css">
 <script>
@@ -53,7 +54,8 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
 {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Netmin","url":"https://min.tools/netmin/","operatingSystem":"macOS 14 or later","applicationCategory":"UtilitiesApplication","description":"Network diagnostics for the Mac without the terminal: DNS, routing, local devices, mail, TLS, websites, and ports in one app."}},
 {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Keymin","url":"https://min.tools/keymin/","operatingSystem":"macOS 14 or later","applicationCategory":"UtilitiesApplication","description":"A native Mac editor for the configuration of the skhd hotkey daemon: record a shortcut, pick the key and modifiers, write the command, and save the file in skhd's own syntax with comments and spacing preserved."}},
 {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Agemin","url":"https://min.tools/agemin/","operatingSystem":"macOS 14 or later","applicationCategory":"UtilitiesApplication","description":"A native Mac app that encrypts and decrypts files in the age format: encrypt for the SSH and age keys of the people who should open them, or with a passphrase, and decrypt with your own keys, with no age tool to install."}},
-{"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"Paletmin","url":"https://min.tools/paletmin/","operatingSystem":"macOS, Windows, Linux, ChromeOS","browserRequirements":"Google Chrome 118 or later, or Firefox 140 or later","applicationCategory":"BrowserApplication","description":"A browser extension for Chrome and Firefox that switches the website in the current tab between its light and dark palette with one click, with no data collection and no network requests."}}
+{"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"Passmin","url":"https://min.tools/passmin/","operatingSystem":"macOS 14 or later","applicationCategory":"UtilitiesApplication","description":"Generate passphrases, passwords, and PINs offline on your Mac. Turn a service name into a phone keypad memory cue."}},
+{"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"Paletmin","url":"https://min.tools/paletmin/","operatingSystem":"macOS, Windows, Linux, ChromeOS","browserRequirements":"Google Chrome 118 or later, or Firefox 140 or later","applicationCategory":"BrowserApplication","description":"A browser extension for Chrome and Firefox that switches the website in the current tab between its light and dark palette with one click, with no data collection and no network requests."}}
 ]}]}
 </script>
 </head>
@@ -124,12 +126,12 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
     <div class="wrap">
       <p class="whatsnew org-status"><span class="plat on">Freedom by design</span><span class="plat fact">Source available</span><span class="plat fact">No tracking</span></p>
       <h1>Focused apps that <span class="grad">keep to themselves</span>.</h1>
-      <p class="sub">Min Tools is a collection of small apps built around privacy, each at home where it runs. Every one does a single job, talks only to the services you choose, and publishes its source on GitHub so you can see for yourself. No Min&nbsp;Tools accounts, analytics, or servers.</p>
+      <p class="sub">Min Tools is a collection of small apps built around privacy, each at home where it runs. Each app does one job and connects only to services you choose. You can read the source for released apps on GitHub. No Min&nbsp;Tools accounts, analytics, or servers.</p>
       <div class="actions">
         <a class="cta primary" href="#apps"><svg class="ic"><use href="#i-box"/></svg>See the apps</a>
         <a class="cta ghost" href="https://github.com/min-tools"><svg class="ic"><use href="#i-code"/></svg>Source on GitHub</a>
       </div>
-      <p class="fine">Free to try. The Mac apps are on the Mac App Store and need macOS 14 or later on Apple silicon. Paletmin is on the Chrome Web Store and Mozilla Add-ons, for Chrome 118 or Firefox 140 and later.</p>
+      <p class="fine">Free to try. Five Mac apps are on the Mac App Store, with Passmin coming soon. All require macOS 14 or later. Paletmin is on the Chrome Web Store and Mozilla Add-ons, for Chrome 118 or Firefox 140 and later.</p>
     </div>
 
     <ul class="trio" aria-label="Current apps">
@@ -138,6 +140,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
       <li><a href="netmin/"><img src="netmin/icon.png" alt="" width="512" height="512"><b>Netmin</b><span>Network</span></a></li>
       <li><a href="keymin/"><img src="keymin/icon.png" alt="" width="512" height="512"><b>Keymin</b><span>Hotkeys</span></a></li>
       <li><a href="agemin/"><img src="agemin/icon.png" alt="" width="512" height="512"><b>Agemin</b><span>Encryption</span></a></li>
+      <li><a href="passmin/"><img src="passmin/icon.png" alt="" width="512" height="512"><b>Passmin</b><span>Passwords</span></a></li>
       <li><a href="paletmin/"><img src="paletmin/icon.png" alt="" width="512" height="512"><b>Paletmin</b><span>Palette</span></a></li>
     </ul>
 
@@ -314,6 +317,25 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
 
         <article class="app-card reveal">
           <div class="shot" aria-hidden="true">
+            <div class="win ps">
+              <div class="win-bar"><div class="dots"><i></i><i></i><i></i></div>Passmin</div>
+              <div class="ps-main">
+                <div class="ps-segments"><span class="on">Passphrase</span><span>Password</span><span>PIN</span></div>
+                <div class="ps-panel">
+                  <div class="ps-row"><b>Passphrase</b><span>36 characters</span></div>
+                  <div class="ps-phrase">cedar otter velvet tulip coral drift</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="app-head"><img src="passmin/icon-128.png" alt="" width="128" height="128"><div><h3>Passmin</h3><p>Passwords made on your Mac.</p></div></div>
+          <p>Generate a passphrase, password, or PIN offline. Start with six words separated by spaces, or choose the characters a site accepts. Passmin keeps no password history and clears its clipboard copy after 30 seconds or when you quit, whichever comes first.</p>
+          <ul class="bits"><li>Works offline</li><li>Keypad converter</li><li>Coming soon</li></ul>
+          <div class="links"><a class="cta primary small" href="passmin/">Learn more</a><a class="cta ghost small" href="passmin/support/">Support</a></div>
+        </article>
+
+        <article class="app-card reveal">
+          <div class="shot" aria-hidden="true">
             <div class="win pt">
               <div class="pt-tabs">
                 <div class="pt-tab"><i class="fav"></i>min.tools<span class="x">×</span></div>
@@ -346,10 +368,10 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
       <div class="copy reveal">
         <p class="eyebrow"><svg class="ic"><use href="#i-code"/></svg>Source available</p>
         <h2>Read the code.</h2>
-        <p class="lead">Every app shown here publishes its complete source on GitHub. What each one sends, stores, and runs is there to read.</p>
+        <p class="lead">You can read the complete source of each released app on GitHub. What each one sends, stores, and runs is there to read.</p>
         <ul class="feats">
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-git"/></svg></span><div><h3>The whole app, in the open</h3><p>Each repository holds the app, its tests, its privacy policy, and, for the Mac apps, its translations.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-doc"/></svg></span><div><h3>A license that lets you look</h3><p>The Mac apps use PolyForm Strict 1.0.0 with added permissions: read and inspect the code, and prepare contributions to the official repository. It is source available rather than open source; redistribution is not permitted, and the names and icons stay ours. Paletmin is open source under the MIT license.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-doc"/></svg></span><div><h3>A license that lets you look</h3><p>The published Mac apps use PolyForm Strict 1.0.0 with added permissions: read and inspect the code, and prepare contributions to the official repository. It is source available rather than open source; redistribution is not permitted, and the names and icons stay ours. Paletmin is open source under the MIT license.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-hand"/></svg></span><div><h3>Issues and pull requests welcome</h3><p>Bug reports, translations, reviews, and focused changes all help, under the contribution terms published in each repository.</p></div></li>
         </ul>
       </div>
@@ -361,6 +383,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
           <div class="row"><img src="netmin/icon-128.png" alt="" width="128" height="128" style="width:2.2em;height:2.2em;border-radius:0.55em"><div class="t"><b><code>netmin-macos</code></b><span>Swift · SwiftUI · PolyForm Strict + permissions</span></div><span class="tag ok">Public</span></div>
           <div class="row"><img src="keymin/icon-128.png" alt="" width="128" height="128" style="width:2.2em;height:2.2em;border-radius:0.55em"><div class="t"><b><code>keymin-macos</code></b><span>Swift · SwiftUI · PolyForm Strict + permissions</span></div><span class="tag ok">Public</span></div>
           <div class="row"><img src="agemin/icon-128.png" alt="" width="128" height="128" style="width:2.2em;height:2.2em;border-radius:0.55em"><div class="t"><b><code>agemin-macos</code></b><span>Swift · SwiftUI · PolyForm Strict + permissions</span></div><span class="tag ok">Public</span></div>
+          <div class="row"><img src="passmin/icon-128.png" alt="" width="128" height="128" style="width:2.2em;height:2.2em;border-radius:0.55em"><div class="t"><b><code>passmin-macos</code></b><span>Swift · SwiftUI</span></div><span class="tag ask">Coming soon</span></div>
           <div class="row"><img src="paletmin/icon-128.png" alt="" width="128" height="128" style="width:2.2em;height:2.2em;border-radius:0.55em"><div class="t"><b><code>paletmin-chrome</code></b><span>JavaScript · Chrome extension · MIT</span></div><span class="tag ok">Public</span></div>
           <div class="row"><img src="paletmin/icon-128.png" alt="" width="128" height="128" style="width:2.2em;height:2.2em;border-radius:0.55em"><div class="t"><b><code>paletmin-firefox</code></b><span>JavaScript · Firefox add-on · MIT</span></div><span class="tag ok">Public</span></div>
         </div>
@@ -373,10 +396,10 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
       <div class="copy reveal">
         <p class="eyebrow"><svg class="ic"><use href="#i-lock"/></svg>No tracking</p>
         <h2>No Min Tools accounts, analytics, or servers.</h2>
-        <p class="lead">These apps keep their data on your device and send no usage data to Min Tools. Network requests depend on the features you use: AI providers, websites, network checks, optional iCloud sync, and Apple purchases. Keymin and Agemin have no network entitlement, and Paletmin makes no requests at all.</p>
+        <p class="lead">These apps keep their data on your device and send no usage data to Min Tools. Network requests depend on the features you use: AI providers, websites, network checks, optional iCloud sync, and Apple purchases. Keymin, Agemin, and Passmin have no network entitlement, and Paletmin makes no requests at all.</p>
         <ul class="feats">
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-shield"/></svg></span><div><h3>Kept in the sandbox</h3><p>Each Mac app keeps its data in its own container; Keymin also edits the configuration file you choose, and Agemin reads the key folders you choose and writes only where you save. Paletmin keeps its two small settings inside the browser. Langmin stores API keys separately in Keychain and can sync your Library through iCloud if you enable it.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-arrow-right"/></svg></span><div><h3>You choose the features that connect</h3><p>Langmin connects to the providers and websites you use. Netmin contacts the systems needed for each check. Pastemin never uploads clipboard history, Keymin and Agemin have no network entitlement, and Paletmin makes no network requests at all.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-arrow-right"/></svg></span><div><h3>You choose the features that connect</h3><p>Langmin connects to the providers and websites you use. Netmin contacts the systems needed for each check. Pastemin never uploads clipboard history, Keymin, Agemin, and Passmin have no network entitlement, and Paletmin makes no network requests at all.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-doc"/></svg></span><div><h3>Plain-language policies</h3><p>Each has its own privacy policy. This site generates its privacy pages from those policies and checks that the text matches.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-key"/></svg></span><div><h3>Purchases through Apple</h3><p>The Mac apps include a 30-day trial, and Pro is bought through the App Store; Apple never shares your payment details with us. Paletmin has nothing to buy.</p></div></li>
         </ul>
@@ -403,12 +426,12 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
       <div class="details">
         <div class="card reveal"><h3><svg class="ic"><use href="#i-cpu"/></svg>Native to where it runs</h3><p>The Mac apps use AppKit and SwiftUI on Apple silicon and follow your Mac's appearance, contrast, accent, and reduced-motion settings. Paletmin is plain JavaScript inside Chrome or Firefox, with an icon drawn for their light and dark toolbars.</p></div>
         <div class="card reveal d1"><h3><svg class="ic"><use href="#i-shield"/></svg>Sandboxed</h3><p>The Mac apps run in the App Sandbox with Hardened Runtime and need no administrator access. Pastemin's direct builds can request Accessibility access for optional automatic paste; its App Store edition uses manual paste. Keymin edits the file you choose; Agemin reads the key folders you choose. Paletmin runs inside the browser with only the permissions it needs.</p></div>
-        <div class="card reveal d2"><h3><svg class="ic"><use href="#i-keyboard"/></svg>Keyboard first</h3><p>Use keyboard shortcuts for common actions. Langmin and Pastemin open from other apps; Netmin lets you find tools and run checks from the keyboard; Keymin records a shortcut as you press it; Agemin encrypts with one key press; Paletmin takes a browser shortcut.</p></div>
-        <div class="card reveal"><h3><svg class="ic"><use href="#i-translate"/></svg>Localized</h3><p>Langmin, Pastemin, Netmin, and Agemin are available in more than twenty-five languages and follow your Mac's language settings. Keymin starts in English. Translations are welcome as contributions.</p></div>
+        <div class="card reveal d2"><h3><svg class="ic"><use href="#i-keyboard"/></svg>Keyboard first</h3><p>Use keyboard shortcuts for common actions. Langmin and Pastemin open from other apps; Netmin lets you find tools and run checks from the keyboard; Keymin records a shortcut as you press it; Agemin encrypts with one key press. In Passmin, <kbd>⌘R</kbd> generates a new result and <kbd>⌘Y</kbd> reveals or hides it. Paletmin takes a browser shortcut.</p></div>
+        <div class="card reveal"><h3><svg class="ic"><use href="#i-translate"/></svg>Localized</h3><p>Langmin, Pastemin, Netmin, and Agemin are available in more than twenty-five languages and follow your Mac's language settings. Keymin and Passmin are in English. Translations are welcome as contributions.</p></div>
         <div class="card reveal d1"><h3><svg class="ic"><use href="#i-clock"/></svg>Free to start</h3><p>The Mac apps start with 30 days of full access, without starting a subscription. A free tier remains afterward. Pro is a yearly subscription or a one-time lifetime purchase, with Family Sharing where enabled. Paletmin is free.</p></div>
-        <div class="card reveal d2"><h3><svg class="ic"><use href="#i-mac"/></svg>Requirements</h3><p>Langmin, Pastemin, Netmin, Keymin, and Agemin currently require an Apple-silicon Mac running macOS 14 or later. To run the hotkeys you edit in Keymin, install skhd or skhd.zig. Paletmin needs Chrome 118 or Firefox 140 or later on a desktop system. Each product page lists its current requirements.</p></div>
+        <div class="card reveal d2"><h3><svg class="ic"><use href="#i-mac"/></svg>Requirements</h3><p>Langmin, Pastemin, Netmin, Keymin, and Agemin currently require an Apple-silicon Mac running macOS 14 or later. Passmin runs on Intel and Apple silicon with macOS 14 or later. Keymin requires skhd or skhd.zig to run hotkeys. Paletmin needs Chrome 118 or Firefox 140 or later on a desktop system. Each product page lists its current requirements.</p></div>
         <div class="card reveal"><h3><svg class="ic"><use href="#i-box"/></svg>Nothing extra to install</h3><p>No developer runtimes or companion apps are needed. The Mac apps include their own helpers; some Apple features may download on-device models. Keymin is the one exception by design: it edits the configuration of skhd, which you install yourself. Agemin implements the age format itself, so the age tool is not needed. Paletmin is a single extension.</p></div>
-        <div class="card reveal d1"><h3><svg class="ic"><use href="#i-person"/></svg>One developer</h3><p>Min Tools is made by Ilia Ross. Questions and bug reports go to the relevant app's GitHub repository.</p></div>
+        <div class="card reveal d1"><h3><svg class="ic"><use href="#i-person"/></svg>One developer</h3><p>Min Tools is made by Ilia Ross. You can ask questions and report problems on GitHub.</p></div>
       </div>
     </div>
   </section>
@@ -420,7 +443,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
       <p class="lead">Visit each app's repository for progress and launch updates. You can report problems, improve translations, review code, or contribute a change.</p>
       <div class="ways">
         <div class="edge"><span class="badge"><svg class="ic"><use href="#i-chat"/></svg></span><h3>Report a bug</h3><p>Or suggest an improvement in the app's repository. Say what happened and what you expected, and leave out private text, clipboard content, addresses, and keys.</p></div>
-        <div class="edge"><span class="badge"><svg class="ic"><use href="#i-code"/></svg></span><h3>Translate or contribute code</h3><p>Improve a translation, clarify an instruction, or send a small, focused change or review, under the contribution terms in each repository. Langmin, Pastemin, and Netmin have more than twenty-five languages each. Keymin and Agemin are ready for their first.</p></div>
+        <div class="edge"><span class="badge"><svg class="ic"><use href="#i-code"/></svg></span><h3>Translate or contribute code</h3><p>Improve a translation, clarify an instruction, or send a small, focused change or review, under the contribution terms in each repository. Langmin, Pastemin, Netmin, and Agemin each support more than twenty-five languages. Keymin and Passmin are in English.</p></div>
         <div class="edge"><span class="badge"><svg class="ic"><use href="#i-hand"/></svg></span><h3>Share an app</h3><p>Tell someone who could use it. A Pro purchase on the Mac App Store supports development.</p></div>
         <!-- A link rather than a div: data-doc opens the donate page in the
              dialog, which reads the name and summary from the .t span. -->

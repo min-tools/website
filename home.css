@@ -82,6 +82,27 @@ body.landing header.site.scrolled .brand img.dark {
   color: var(--muted);
 }
 
+/* Wrap the seven icons into balanced rows on smaller screens. */
+@media (max-width: 760px) {
+  .trio {
+    max-width: 500px;
+    gap: 22px 2%;
+    padding: 0 8px;
+  }
+
+  .trio li {
+    width: 23%;
+  }
+
+  .trio b {
+    font-size: clamp(13px, 3.6vw, 16px);
+  }
+
+  .trio span {
+    font-size: clamp(11px, 3.2vw, 13px);
+  }
+}
+
 /* The app shelf: one card per app with a cropped window on top, two per
    row. */
 .apps {
@@ -242,6 +263,15 @@ body.landing header.site.scrolled .brand img.dark {
   padding: 10px 16px;
   border-radius: 12px;
   font-size: 15px;
+}
+
+/* Center the last app when the final row has just one card. */
+@media (min-width: 861px) {
+  .app-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 9px);
+  }
 }
 
 /* Stack complete cards when two readable previews no longer fit. */
