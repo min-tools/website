@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Langmin — Private AI Language Assistant for Mac</title>
-<meta name="description" content="Proofread, rewrite, explain, summarize, translate, and look up words from any Mac app. Extract text from PDFs and screenshots on your Mac. Transcribe recordings with Apple on device or OpenAI. Use Apple Intelligence or your own AI provider. No Langmin account or servers.">
+<meta name="description" content="Proofread, rewrite, explain, summarize, translate, and look up words from any Mac app. Extract text from PDFs and screenshots on your Mac. Transcribe recordings with Apple on device or OpenAI. Apple Intelligence is free. Cloud models require a trial or Langmin Pro. No Langmin account or servers.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://min.tools/langmin/">
 <meta property="og:type" content="website">
@@ -38,7 +38,7 @@ document.documentElement.classList.add("js");
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.documentElement.classList.add("motion"); }
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Langmin","url":"https://min.tools/langmin/","image":"https://min.tools/langmin/icon.png","operatingSystem":"macOS 14 or later","applicationCategory":"UtilitiesApplication","installUrl":"https://apps.apple.com/app/id6814809241","description":"A native macOS language assistant with six modes, follow-up conversations, narration, local document reading, and Apple or OpenAI audio transcription. Use Apple Intelligence on device or a provider with your own API key.","author":{"@type":"Person","name":"Ilia Ross","url":"https://github.com/iliaross"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Langmin","url":"https://min.tools/langmin/","image":"https://min.tools/langmin/icon.png","operatingSystem":"macOS 14 or later","applicationCategory":"UtilitiesApplication","installUrl":"https://apps.apple.com/app/id6814809241","description":"A native macOS language assistant with six modes, follow-up conversations, narration, local document reading, and Apple or OpenAI audio transcription. Apple Intelligence is free. Cloud models and custom endpoints require a trial or Langmin Pro.","author":{"@type":"Person","name":"Ilia Ross","url":"https://github.com/iliaross"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 </head>
 <body class="landing">
@@ -123,7 +123,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
         <a class="cta primary" href="https://apps.apple.com/app/id6814809241"><svg class="ic"><use href="#i-mac"/></svg>Download on the Mac App Store</a>
         <a class="cta ghost" href="https://github.com/min-tools/langmin-macos"><svg class="ic"><use href="#i-code"/></svg>Source on GitHub</a>
       </div>
-      <p class="fine">macOS 14 or later. Free with Apple Intelligence on device, and 30 days of full access from first launch.</p>
+      <p class="fine">macOS 14 or later. Apple Intelligence is free. The 30-day Pro trial starts when you first download Langmin from the Mac App Store.</p>
     </div>
 
     <!-- Fixed example content stays visible without motion; landing.js
@@ -198,8 +198,8 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
 
     <ul class="trust reveal" aria-label="Highlights">
       <li><svg class="ic"><use href="#i-sparkles"/></svg>Apple Intelligence on device</li>
-      <li><svg class="ic"><use href="#i-key"/></svg>Or your own API key</li>
-      <li><svg class="ic"><use href="#i-eye-off"/></svg>No account, no Langmin servers</li>
+      <li><svg class="ic"><use href="#i-key"/></svg>Cloud models with a trial or Pro</li>
+      <li><svg class="ic"><use href="#i-eye-off"/></svg>No Langmin account or servers</li>
       <li><svg class="ic"><use href="#i-keyboard"/></svg>One shortcut in every app</li>
       <li><svg class="ic"><use href="#i-wave"/></svg>Local document reading and Apple transcription</li>
       <li><svg class="ic"><use href="#i-mac"/></svg>Mac App Store, Family Sharing</li>
@@ -349,7 +349,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
         <div class="edge reveal d1"><span class="badge"><svg class="ic"><use href="#i-scan"/></svg></span><h3>Files read on device</h3><p>Read PDF, DOCX, and TXT files locally, with on-device text recognition for images and scanned PDFs. Source documents stay on your Mac; extracted text follows your model-sharing permissions.</p></div>
         <div class="edge reveal d2"><span class="badge"><svg class="ic"><use href="#i-text"/></svg></span><h3>Fixes text where it already is</h3><p>Select text in Mail, Pages, or Notes and use Proofread or Rewrite from Services to replace it in place. No Accessibility permission or simulated keystrokes are needed.</p></div>
         <div class="edge reveal"><span class="badge"><svg class="ic"><use href="#i-chat"/></svg></span><h3>Follow up on anything</h3><p>A proofread, a translation, a dictionary entry: every result is the start of a thread, and you can switch models halfway through it.</p></div>
-        <div class="edge reveal d1"><span class="badge"><svg class="ic"><use href="#i-key"/></svg></span><h3>Your keys, your bill, or no bill</h3><p>Apple Intelligence costs nothing and stays local. Cloud models run on your own account, straight to the provider. With Pro, a model on your own machine works too, through LM Studio or Ollama.</p></div>
+        <div class="edge reveal d1"><span class="badge"><svg class="ic"><use href="#i-key"/></svg></span><h3>Choose where your text goes</h3><p>Apple Intelligence runs on your Mac for free. During the trial or with Pro, use your own cloud account or connect to a local model through LM Studio or Ollama.</p></div>
         <div class="edge reveal d2"><span class="badge"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Warns before secrets leave</h3><p>Secret Protection can warn before sending text that appears to contain passwords, tokens, or API keys to a remote provider. It is on by default.</p></div>
         <div class="edge reveal"><span class="badge"><svg class="ic"><use href="#i-broom"/></svg></span><h3>Removes invisible text watermarks</h3><p>Optional cleanup removes unwanted invisible characters used as text watermarks on your Mac. It preserves code blocks and characters needed for emoji and writing systems.</p></div>
         <div class="edge reveal d1"><span class="badge"><svg class="ic"><use href="#i-translate"/></svg></span><h3>Several languages in one run</h3><p>Translate into Serbian, Spanish, and Japanese at once, keep recent targets one click away, and let Langmin notice when the text is already in the target language. Serbian works in both scripts.</p></div>
@@ -366,7 +366,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
         <p class="lead">Meeting audio, voice memos, lectures, interviews: drag an M4A, MP3, or WAV file into the input and the transcript lands as editable text, ready for any mode.</p>
         <ul class="feats">
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-mac"/></svg></span><div><h3>Transcribed on your Mac, free</h3><p>Apple speech recognition runs on device on macOS 26 or later. Choose a supported language or use your Mac's language. macOS may download a speech model after asking you. Recordings stay on your Mac, and Apple Intelligence is not required.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-cloud"/></svg></span><div><h3>Or OpenAI with your key</h3><p>Pro can send a recording to GPT-Transcribe on your own OpenAI account: it detects the language and accepts files up to 25 MB. Langmin asks for separate audio-sharing permission before uploading.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-cloud"/></svg></span><div><h3>Transcribe with OpenAI</h3><p>During the trial or with Pro, use your OpenAI API key to transcribe files up to 25 MB. GPT-Transcribe detects the language automatically. Langmin asks for separate audio-sharing permission before uploading.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-summarize"/></svg></span><div><h3>Then do something with it</h3><p>The transcript is plain text in the input. Review it, then summarize the meeting, translate the interview, or proofread the dictated draft. You can choose different providers for transcription and writing.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-scan"/></svg></span><div><h3>Documents and images, the same way</h3><p>PDF, Word, and text files are read on your Mac; screenshots and scanned PDFs go through on-device OCR. Source documents are not uploaded. Extracted text follows the same model-sharing permissions as typed text.</p></div></li>
         </ul>
@@ -591,12 +591,12 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
     <div class="wrap split flip">
       <div class="copy reveal">
         <p class="eyebrow"><svg class="ic"><use href="#i-cpu"/></svg>Bring your own model</p>
-        <h2>Apple Intelligence on your Mac. Cloud models with your key.</h2>
-        <p class="lead">Text generation uses Apple Intelligence by default when it is available: free, on device, and nothing leaves your Mac.</p>
+        <h2>Apple Intelligence, cloud models, or your own server.</h2>
+        <p class="lead">Cloud models and custom endpoints require an active trial or Langmin Pro. Pro is available only as an in-app purchase.</p>
         <ul class="feats">
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-sparkles"/></svg></span><div><h3>On your Mac</h3><p>On macOS 26 or later with Apple Intelligence enabled, every mode can generate text on device without an API key.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-key"/></svg></span><div><h3>Your own keys</h3><p>Add a key for OpenAI, Anthropic, Google Gemini, xAI Grok, or DeepSeek. Keys are stored in macOS Keychain and sent only to the corresponding provider. API usage is billed separately.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-cpu"/></svg></span><div><h3>Local and custom models</h3><p>Point a Custom Endpoint at LM Studio, Ollama, Groq, or any OpenAI-compatible server, including models running on your own machine.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-sparkles"/></svg></span><div><h3>On your Mac</h3><p>On macOS 26 or later, Langmin uses Apple Intelligence by default when enabled. All six modes work on your Mac for free without an API key.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-key"/></svg></span><div><h3>Your provider account</h3><p>Your API key connects Langmin to your provider account. It doesn't unlock Pro or start a trial. Your provider bills you directly for usage.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-cpu"/></svg></span><div><h3>Local and custom models</h3><p>Connect to LM Studio, Ollama, Groq, or another OpenAI-compatible server. You only need a key if the server requires one.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-research"/></svg></span><div><h3>Web research</h3><p>Let OpenAI, Anthropic, or Gemini models search the web for current facts and cite their sources.</p></div></li>
         </ul>
         <div class="providers"><span>Apple Intelligence</span><span>OpenAI</span><span>Anthropic</span><span>Google Gemini</span><span>xAI Grok</span><span>DeepSeek</span><span>Custom Endpoint</span></div>
@@ -673,7 +673,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
         <p class="lead">Any result can be narrated, follow-ups included, and dictionary entries pronounce the headword and every example.</p>
         <ul class="feats">
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-mac"/></svg></span><div><h3>Apple voices, on device</h3><p>Use Apple voices on your Mac for free, in supported languages.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-mic"/></svg></span><div><h3>OpenAI and Grok voices</h3><p>With your key: Cedar, Nova, Marin, and the rest of OpenAI Speech, or Grok's multilingual Iris, Altair, Eve, and more.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-mic"/></svg></span><div><h3>OpenAI and Grok voices</h3><p>During the trial or with Pro, use your provider key to hear OpenAI voices like Cedar and Nova or Grok voices like Iris and Altair.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-follow"/></svg></span><div><h3>Playback controls</h3><p>Skip five seconds either way, pick the speed, and watch the sentence being read light up. Save the audio next to the text.</p></div></li>
         </ul>
       </div>
@@ -727,8 +727,8 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
         <h2>Look it up. Hear it. See it. Keep it.</h2>
         <p class="lead">Look up a word to see definitions grouped by part of speech, pronunciation, numbered meanings, examples, synonyms, antonyms, and common phrases. You can also add an illustration.</p>
         <ul class="feats">
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-speaker"/></svg></span><div><h3>Every word and sentence has a play button</h3><p>Hear the headword, each part of speech, and every example sentence. Apple voices speak on device; OpenAI and Grok voices join in with your key.</p></div></li>
-          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-image"/></svg></span><div><h3>A picture, when you want one</h3><p>Turn on Illustration and each lookup gets an image: Image Playground draws it on your Mac, or OpenAI draws it with your key. Replace, remove, or export it any time.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-speaker"/></svg></span><div><h3>Every word and sentence has a play button</h3><p>Hear the headword, each part of speech, and every example sentence. Apple voices work on your Mac. The trial and Pro also support OpenAI and Grok voices.</p></div></li>
+          <li class="feat"><span class="badge"><svg class="ic"><use href="#i-image"/></svg></span><div><h3>A picture, when you want one</h3><p>Image Playground can illustrate each word on your Mac. During the trial or with Pro, you can also use your OpenAI key. Replace, remove, or export the picture any time.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-level"/></svg></span><div><h3>Written for your level</h3><p>Pick CEFR level A, B, or C and the definitions and examples match it. Entries can add a section in your own language, with the translated word and its own pronunciation.</p></div></li>
           <li class="feat"><span class="badge"><svg class="ic"><use href="#i-star"/></svg></span><div><h3>Keep what you are learning</h3><p>Save an entry to the Library with one click, picture included, and star the words you are drilling. Entries stay on your Mac and sync through iCloud only if you enable it.</p></div></li>
         </ul>
@@ -868,12 +868,12 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
       <div class="sec-head center reveal">
         <p class="eyebrow"><svg class="ic"><use href="#i-star"/></svg>Langmin Pro</p>
         <h2>Free where it matters. Pro when you want more.</h2>
-        <p class="lead">Free to download, with 30 days of full access. After the trial, on-device features stay free. Pro adds cloud services, custom endpoints, Library folders, and iCloud sync. Provider API charges are separate.</p>
+        <p class="lead">Try Pro free for 30 days. Pro adds cloud services, custom endpoints, Library folders, and iCloud sync. Your provider bills you separately for usage.</p>
       </div>
       <div class="plans">
         <div class="plan reveal">
           <p class="name">Free <span class="price">Forever</span></p>
-          <p class="tag">Everything on device, no account.</p>
+          <p class="tag">Use Apple Intelligence and built-in Mac tools.</p>
           <ul>
             <li><svg class="ic"><use href="#i-check-circle"/></svg><div>All six modes with Apple Intelligence</div></li>
             <li><svg class="ic"><use href="#i-check-circle"/></svg><div>Follow-up conversations on every result</div></li>
@@ -908,7 +908,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
           </div>
         </div>
       </div>
-      <p class="plan-note reveal">The trial begins after you accept its notice at first launch. It needs no card or additional account, starts no subscription, and charges nothing. Trial timing stays on your Mac. Provider API charges are separate. If a subscription lapses, Langmin returns to the free tier and everything in your Library stays readable and exportable.</p>
+      <p class="plan-note reveal">The 30 days start on the original download date recorded by the Mac App Store. Reinstalling Langmin doesn't restart the trial. No subscription starts automatically. If your subscription ends, you can still read and export everything in your Library.</p>
       <p class="plan-note reveal">US base prices are shown in USD. Apple converts prices for other App Store regions and handles purchases, renewals, and refunds. Lifetime purchases do not appear in Apple's subscription settings.</p>
     </div>
   </section>
@@ -926,7 +926,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { document.d
         <div class="card reveal"><h3><svg class="ic"><use href="#i-menubar"/></svg>Menu bar mode</h3><p>Close every window and Langmin keeps running in the menu bar for shortcuts and Services; <kbd>⌘Q</kbd> quits it. The Library opens in the main window or in its own, and Langmin remembers which you prefer.</p></div>
         <div class="card reveal d1"><h3><svg class="ic"><use href="#i-rewrite"/></svg>Humanize</h3><p>Humanize asks the model for more natural phrasing while preserving meaning. It does not promise to evade AI detectors.</p></div>
         <div class="card reveal d2"><h3><svg class="ic"><use href="#i-shield"/></svg>Sandboxed</h3><p>Langmin runs in the App Sandbox and uses macOS Services and the clipboard without Accessibility permission or simulated copy-and-paste keystrokes.</p></div>
-        <div class="card reveal"><h3><svg class="ic"><use href="#i-mac"/></svg>Requirements</h3><p>An Apple-silicon Mac running macOS 14 or later. Apple Intelligence needs macOS 26 with Apple Intelligence turned on. Apple transcription also needs macOS 26 and a supported language. Cloud providers need your own API key.</p></div>
+        <div class="card reveal"><h3><svg class="ic"><use href="#i-mac"/></svg>Requirements</h3><p>An Apple-silicon Mac running macOS 14 or later. Apple Intelligence and Apple transcription require macOS 26 or later. Cloud models require your own API key and either an active trial or Langmin Pro.</p></div>
         <div class="card reveal d1"><h3><svg class="ic"><use href="#i-code"/></svg>Source available</h3><p>The app's source is published on GitHub under the PolyForm Strict License 1.0.0 with added permissions, so you can read exactly what leaves your Mac.</p></div>
         <div class="card reveal d2"><h3><svg class="ic"><use href="#i-link"/></svg>Automation</h3><p>Run any mode from Shortcuts or a script.</p><pre>langmin://run?mode=summarize&amp;text=…
 langmin://run?mode=translate&amp;text=…&amp;language=Serbian
