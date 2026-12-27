@@ -682,8 +682,13 @@ body.landing header.site nav a.on:hover {
 
 .sat.hud {
   left: -5%;
-  top: 30%;
+  top: 58%;
   animation-delay: -2s;
+}
+
+/* Leave the recording's own progress indicator visible during import. */
+[data-hero]:has(.pane-in[data-import]) .sat.hud {
+  display: none;
 }
 
 .sat.toast {
@@ -1664,6 +1669,13 @@ html.motion [data-hero]:not(.live) .typed {
   background: var(--keycap-bg);
   border: 1px solid var(--win-border);
   box-shadow: var(--keycap-shadow);
+}
+
+/* Keep Langmin's floating badges inside the viewport on smaller screens. */
+@media (min-width: 721px) {
+  .stage[data-hero] {
+    width: 90%;
+  }
 }
 
 @media (max-width: 720px) {
