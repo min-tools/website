@@ -271,7 +271,7 @@
   // ---------------------------------------------------------------------------------------------------------------------
   // The Langmin hero animates fixed example sessions; it makes no model requests.
 
-  const MODEL = "GPT-5.6 Luna";
+  const MODEL = "GPT-6.3 Astra";
   // Each scene: the mode it selects, the request typed, the streamed result, and a follow-up with its reply. Blocks are
   // headings (h), language labels (l), paragraphs (p) with an optional lang, or speaker labels (who).
   const SCENES = [
