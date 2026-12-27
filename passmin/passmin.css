@@ -1,0 +1,256 @@
+/* The full Generator window and its cropped home page preview. */
+.stage .ps {
+  display: grid;
+  grid-template-columns: 20% minmax(0, 1fr);
+  font-size: clamp(10px, 1.45cqw, 14px);
+}
+
+.ps-side {
+  display: flex;
+  flex-direction: column;
+  padding: 1em;
+  background: var(--win-2);
+  border-right: 1px solid var(--win-line);
+}
+
+.ps-side > div:not(.dots) {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  padding: 0.7em;
+  border-radius: 0.65em;
+}
+
+.ps-side .ps-brand {
+  margin: 0.65em 0;
+  font-size: 1.45em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.ps-brand img {
+  width: 1.55em;
+  height: 1.55em;
+  border-radius: 22.5%;
+  box-shadow: none;
+}
+
+.ps-active {
+  color: var(--win-fg);
+  background: #e3ecfa;
+  font-weight: 600;
+}
+
+.ps-active .ic {
+  color: var(--win-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  .ps-active {
+    background: #22324a;
+  }
+}
+
+.ps-clear {
+  margin-top: auto;
+}
+
+.ps-clear,
+.ps-segments,
+.ps-row {
+  font-weight: 600;
+}
+
+.ps-main,
+.ps-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25em;
+}
+
+.ps-main {
+  padding: 3em 2em;
+  background: var(--win);
+}
+
+.ps-heading {
+  font-size: 1.9em;
+  letter-spacing: -0.025em;
+}
+
+.ps-segments {
+  display: flex;
+  text-align: center;
+  background: var(--win-fill);
+  border-radius: 2em;
+}
+
+.ps-main > .ps-segments {
+  width: min(100%, 23em);
+}
+
+.ps-segments span {
+  flex: 1;
+  padding: 0.35em;
+  border-radius: inherit;
+}
+
+.ps-segments .on,
+.ps-row .ps-again,
+.ps-row .ps-copy {
+  background: #0876ef;
+  color: #fff;
+}
+
+.ps-panel {
+  padding: 1.25em;
+  background: var(--pane);
+  border: 1px solid var(--win-line);
+  border-radius: 1em;
+}
+
+.ps-row,
+.ps-button {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+}
+
+.ps-row b {
+  margin-right: auto;
+}
+
+.ps-row [data-length] {
+  border-left: 1px solid var(--win-line);
+  padding-left: 0.6em;
+  color: var(--win-muted);
+}
+
+.ps-row > span:not(.ps-button),
+.ps-note {
+  color: var(--win-muted);
+  font-size: 0.94em;
+  font-weight: 400;
+}
+
+.ps-slider {
+  position: relative;
+  flex: 1;
+  height: 0.4em;
+  border-radius: 1em;
+  background: linear-gradient(to right, var(--win-accent) 16.67%, var(--win-fill-2) 16.67%);
+}
+
+.ps-slider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 16.67%;
+  transform: translate(-50%, -50%);
+  width: 1.45em;
+  height: 1.15em;
+  border-radius: 1em;
+  background: white;
+  box-shadow: 0 1px 4px #0003;
+}
+
+.ps-separator .ps-segments {
+  flex: 1;
+  border-radius: 0.45em;
+}
+
+.ps-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em 1.4em;
+}
+
+.ps-check {
+  width: 1.1em;
+  height: 1.1em;
+  border-radius: 0.3em;
+  background: var(--win-fill-2);
+}
+
+.ps-button {
+  padding: 0.32em 0.9em;
+  background: var(--win-fill);
+  border-radius: 0.5em;
+}
+
+.ps-again.pressed {
+  filter: brightness(0.85);
+}
+
+.ps-copy-hint,
+.ps-summary ~ .row code {
+  margin-left: auto;
+}
+
+.ps-phrase {
+  font: 550 1.5em/1.4 var(--mono);
+}
+
+.shot .ps-main {
+  padding: 1em 1.5em;
+  gap: 0.8em;
+}
+
+.shot .ps-panel {
+  padding: 0.8em 1em;
+  gap: 0.6em;
+}
+
+.shot .ps-phrase {
+  font-size: 1.25em;
+}
+
+/* Keep the result readable when the sidebar no longer fits. */
+@container (max-width: 660px) {
+  .stage .ps {
+    grid-template-columns: minmax(0, 1fr);
+    font-size: clamp(10px, 2.25cqw, 14px);
+  }
+
+  .ps-side {
+    display: none;
+  }
+
+  .ps-main {
+    padding: 1.5em;
+  }
+
+  .ps-separator {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ps-phrase {
+    font-size: 1.32em;
+  }
+}
+
+/* The converter uses the same two-column summary in both appearances. */
+.ps-summary {
+  display: flex;
+  padding: 1.5em 0;
+  margin: 1em;
+  border-radius: 1em;
+  background: linear-gradient(115deg, #4a3bb3, #3354b5, #067587);
+  color: white;
+  text-align: center;
+}
+
+.ps-summary > div {
+  flex: 1;
+}
+
+.ps-summary > div + div {
+  border-left: 1px solid #fff5;
+}
+
+.ps-summary b {
+  display: block;
+  font-size: 3.5em;
+  line-height: 1.2;
+}

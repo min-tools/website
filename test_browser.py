@@ -15,7 +15,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 
 ROOT = Path(__file__).resolve().parent
 SHOTS = Path(tempfile.mkdtemp(prefix='min-website-browser-', dir='/tmp'))
-PRICES = {'langmin': ('19.99', '79.99'), 'netmin': ('14.99', '59.99'), 'pastemin': ('9.99', '39.99'), 'keymin': ('9.99', '39.99')}
+PRICES = {'langmin': ('19.99', '79.99'), 'netmin': ('14.99', '59.99'), 'pastemin': ('9.99', '39.99'), 'keymin': ('9.99', '39.99'),
+          'passmin': ('9.99', '39.99')}
 # Every app page with document dialogs; Paletmin is free and has no Pro section.
 APPS = (*PRICES, 'paletmin')
 
@@ -157,7 +158,8 @@ class BrowserChecks(unittest.TestCase):
                 self.browser.execute_script('arguments[0].scrollIntoView({block:"center",behavior:"instant"})', privacy)
                 privacy.click()
                 self.wait.until(lambda d: d.find_element(By.ID, 'doc-dialog-title').text == 'Privacy policy')
-                self.wait.until(lambda d: len(d.find_elements(By.CSS_SELECTOR, '.doc-scroll h2')) > 0)
+                # Passmin's policy has no subheadings. Wait for policy text, excluding loading and error messages.
+                self.wait.until(lambda d: d.find_elements(By.CSS_SELECTOR, '.doc-scroll p:not(.doc-loading, .doc-fallback)'))
                 self.assertTrue(self.browser.find_element(By.TAG_NAME, 'html').get_attribute('class').find('dialog-open') >= 0)
                 self.browser.find_element(By.CSS_SELECTOR, '.doc-close').send_keys(Keys.ESCAPE)
                 # The browser queues the close event after clearing the open attribute.
@@ -196,7 +198,8 @@ class BrowserChecks(unittest.TestCase):
     def test_live_demos(self):
         """test_live_demos(): let each animated hero advance without JavaScript errors."""
         self.media(motion='no-preference')
-        for app, selector in (('langmin', '[data-hero]'), ('pastemin', '[data-pm]'), ('netmin', '[data-nm]'), ('keymin', '[data-km]')):
+        for app, selector in (('langmin', '[data-hero]'), ('pastemin', '[data-pm]'), ('netmin', '[data-nm]'), ('keymin', '[data-km]'),
+                              ('passmin', '[data-passmin]')):
             with self.subTest(app=app):
                 self.visit(app + '/')
                 before = self.browser.find_element(By.CSS_SELECTOR, selector).get_attribute('innerHTML')

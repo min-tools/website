@@ -46,6 +46,11 @@ PRODUCTS = {
         "repo": "https://github.com/min-tools/agemin-macos",
         "description": "What Agemin reads and writes on your Mac, what it never keeps or sends, and the controls you have.",
     },
+    "passmin": {
+        "name": "Passmin",
+        "repo": "https://github.com/min-tools",
+        "description": "How Passmin handles passwords, service names, clipboard copies, settings, and purchases on your Mac.",
+    },
     # The checkout folder differs from the Mac apps' <slug>-macos pattern.
     "paletmin": {
         "name": "Paletmin",

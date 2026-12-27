@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://min.tools/passmin/terms/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use · Passmin</title>
+<meta name="description" content="The terms under which Passmin and Passmin Pro are provided.">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../icon-128.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../fonts/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script>
+// When framed in the landing-page dialog, hide the standalone page chrome.
+// Direct disk previews use this frame because fetching local files is restricted.
+if (window.self !== window.top) {
+  document.documentElement.classList.add("embed");
+  // report(): send the body height so the parent can size the frame to its content.
+  var report = function () { window.parent.postMessage({ height: Math.ceil(document.body.getBoundingClientRect().height) }, "*"); };
+  window.addEventListener("load", report);
+  window.addEventListener("resize", report);
+  // Click handler(event): route document links through the parent dialog.
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest("a[href]");
+    // Leave clicks outside links alone.
+    if (!link) { return; }
+    var doc = /(^|[/])(support|privacy|terms)[/]index[.]html$/.exec(link.getAttribute("href"));
+    // Ask the parent to load a sibling document and update its dialog header.
+    if (doc) { event.preventDefault(); window.parent.postMessage({ doc: doc[2] }, "*"); } else {
+      // Other destinations should open outside the small document frame.
+      link.target = "_top";
+    }
+  });
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../"><img src="../icon-128.png" alt="" width="128" height="128">Passmin</a>
+  <nav><a href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy</a><a href="../terms/index.html">Terms</a><a href="https://github.com/min-tools">GitHub</a></nav>
+</header>
+<main class="doc">
+<h1>Passmin Terms of Use</h1>
+<p class="meta">Last updated December 27, 2026</p>
+
+<p>Ilia Ross publishes Passmin for macOS. The Mac App Store edition uses Apple’s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">standard End User License Agreement</a>.</p>
+
+<h2>Trial and free access</h2>
+<p>Your first 30 days of full access start when you first get Passmin from the Mac App Store. The trial is free and does not start a subscription.</p>
+<p>Afterward, you get one free copy per local calendar day across passphrases, passwords, and PINs. Only successful copies count. A second copy that day requires Pro, even for the same result. Generating and revealing results, using the converter, and copying converter results remain unlimited.</p>
+
+<h2>Passmin Pro</h2>
+<p>Pro removes the daily copy limit. Apple shows your local price before purchase and handles payment through your Apple Account.</p>
+<ul>
+<li>The yearly subscription renews automatically until canceled. You can <a href="https://apps.apple.com/account/subscriptions">manage your subscription through Apple</a>.</li>
+<li>The lifetime purchase is a single payment with no renewal.</li>
+</ul>
+<p>You can restore purchases using the same Apple Account. If Pro access ends after the trial, the free daily allowance applies again.</p>
+
+<h2>Your results</h2>
+<p>Passmin keeps no password history. You are responsible for storing any result you need. Passmin cannot recover it after it is discarded. The <a href="../privacy/index.html">privacy policy</a> explains how Passmin handles settings, copies, and purchases.</p>
+
+<h2>Word list</h2>
+<p>Passmin includes the unmodified <a href="https://www.eff.org/dice">EFF Long Wordlist</a>, copyright 2016 Electronic Frontier Foundation, under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>.</p>
+
+<h2>Contact</h2>
+<p>For questions about these terms, <a href="../support/index.html">contact Min Tools</a>.</p>
+</main>
+<footer class="site">
+  <a href="https://github.com/iliaross">© 2026 Ilia Ross</a>
+</footer>
+</body>
+</html>

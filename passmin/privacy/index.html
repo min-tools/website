@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Passmin</title>
+<link rel="canonical" href="https://min.tools/passmin/privacy/">
+<meta name="description" content="How Passmin handles passwords, service names, clipboard copies, settings, and purchases on your Mac.">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../icon-128.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../fonts/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script>
+// When framed in the landing-page dialog, hide the standalone page chrome.
+// Direct disk previews use this frame because fetching local files is restricted.
+if (window.self !== window.top) {
+  document.documentElement.classList.add("embed");
+  // report(): send the body height so the parent can size the frame to its content.
+  var report = function () { window.parent.postMessage({ height: Math.ceil(document.body.getBoundingClientRect().height) }, "*"); };
+  window.addEventListener("load", report);
+  window.addEventListener("resize", report);
+  // Click handler(event): route document links through the parent dialog.
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest("a[href]");
+    // Leave clicks outside links alone.
+    if (!link) { return; }
+    var doc = /(^|[/])(support|privacy|terms)[/]index[.]html$/.exec(link.getAttribute("href"));
+    // Ask the parent to load a sibling document and update its dialog header.
+    if (doc) { event.preventDefault(); window.parent.postMessage({ doc: doc[2] }, "*"); } else {
+      // Other destinations should open outside the small document frame.
+      link.target = "_top";
+    }
+  });
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../"><img src="../icon-128.png" alt="" width="128" height="128">Passmin</a>
+  <nav><a href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy</a><a href="../terms/index.html">Terms</a><a href="https://github.com/min-tools">GitHub</a></nav>
+</header>
+<main class="doc">
+<h1>Passmin Privacy Policy</h1>
+<p>Passmin generates passwords and calculates keypad values on your Mac. It has no developer-operated server, account system, ads, analytics or tracking. Passmin never sends service names, results or generator settings to Apple or the developer.</p>
+<p>Passmin saves your last tool, generator mode, lengths, formatting and character rules on this Mac. This includes the characters you enter as allowed symbols or exclusions. Each mode remembers whether to show new results.</p>
+<p>Closing the window quits Passmin. Quitting or clearing the session discards the service name and current result. Passmin keeps your settings and saves no password history.</p>
+<p>When you copy a value, Passmin limits the copy to this Mac and marks it as temporary and sensitive. Passmin clears its copy after 30 seconds or when you quit, whichever comes first. It leaves newer clipboard contents alone. Other apps can still read or save a copy, and a forced quit can prevent cleanup.</p>
+<p>Passmin stores the date you accepted the trial notice and the date of your last free Generator copy on this Mac. It uses those dates to track the local trial and daily allowance. The Mac App Store version counts the 30 days from the original acquisition date verified by Apple.</p>
+<p>Apple’s StoreKit communicates with Apple to get prices, process or restore purchases, and verify access to Passmin Pro. Apple handles payments. Passmin receives purchase status, including access shared through Family Sharing. The developer receives no payment details.</p>
+</main>
+<footer class="site">
+  <a href="https://github.com/iliaross">© 2026 Ilia Ross</a>
+</footer>
+</body>
+</html>

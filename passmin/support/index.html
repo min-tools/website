@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://min.tools/passmin/support/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Passmin</title>
+<meta name="description" content="Get help with Passmin, learn how copying works, and report problems.">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../icon-128.png" type="image/png" sizes="128x128">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../fonts/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css">
+<script>
+// When framed in the landing-page dialog, hide the standalone page chrome.
+// Direct disk previews use this frame because fetching local files is restricted.
+if (window.self !== window.top) {
+  document.documentElement.classList.add("embed");
+  // report(): send the body height so the parent can size the frame to its content.
+  var report = function () { window.parent.postMessage({ height: Math.ceil(document.body.getBoundingClientRect().height) }, "*"); };
+  window.addEventListener("load", report);
+  window.addEventListener("resize", report);
+  // Click handler(event): route document links through the parent dialog.
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest("a[href]");
+    // Leave clicks outside links alone.
+    if (!link) { return; }
+    var doc = /(^|[/])(support|privacy|terms)[/]index[.]html$/.exec(link.getAttribute("href"));
+    // Ask the parent to load a sibling document and update its dialog header.
+    if (doc) { event.preventDefault(); window.parent.postMessage({ doc: doc[2] }, "*"); } else {
+      // Other destinations should open outside the small document frame.
+      link.target = "_top";
+    }
+  });
+}
+</script>
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../"><img src="../icon-128.png" alt="" width="128" height="128">Passmin</a>
+  <nav><a href="../support/index.html">Support</a><a href="../privacy/index.html">Privacy</a><a href="../terms/index.html">Terms</a><a href="https://github.com/min-tools">GitHub</a></nav>
+</header>
+<main class="doc">
+<h1>Support</h1>
+<p class="meta">Help with Passmin for Mac.</p>
+
+<h2>Contact</h2>
+<p>For questions, problems, or suggestions, <a href="https://github.com/min-tools/.github/issues">contact Min Tools on GitHub</a>. Include Passmin in the title, your macOS and Passmin versions, and the steps that led to the problem.</p>
+<p>Reports are public. Use made-up examples. Leave out passwords, PINs, passphrases, service names, and screenshots that show private information.</p>
+<p>For privacy questions or to request a private channel for a security report, email <!--email_off--><a href="mailto:privacy@min.tools">privacy@min.tools</a><!--/email_off-->. Keep vulnerability details out of public reports.</p>
+
+<h2>Common questions</h2>
+<h3>Where can I get Passmin?</h3>
+<p>Passmin is coming to the Mac App Store for Intel and Apple silicon Macs running macOS 14 or later.</p>
+
+<h3>Does Passmin save my passwords?</h3>
+<p>No. Passmin keeps the current result in memory. Changing a generator setting replaces it. Clearing the session or quitting discards it. Save a password you need before doing either.</p>
+
+<h3>How do I switch between passphrases, passwords, and PINs?</h3>
+<p>Press ⌥⌘1 for passphrases, ⌥⌘2 for passwords, or ⌥⌘3 for PINs. These shortcuts also work in Converter. Switching modes replaces the current result.</p>
+
+<h3>Why is the next result already visible?</h3>
+<p>Press ⌘Y to hide or reveal the current result. Passmin remembers this choice separately for passphrases, passwords, and PINs, even after a restart.</p>
+
+<h3>What does the bit count mean?</h3>
+<p>It estimates how much randomness your settings provide. More bits mean a less predictable result. Six random words give about 78 bits. Six digits give about 20 bits. Fixed separators and capitalization add no randomness.</p>
+
+<h3>Why did my copy disappear?</h3>
+<p>Passmin clears its own clipboard copy after 30 seconds or when you quit, whichever comes first. A newer clipboard item stays in place. Other apps may still save a copy. Read the <a href="../privacy/index.html">privacy policy</a> for details.</p>
+
+<h3>How do I match a site’s password rules?</h3>
+<p>Choose 8 to 32 characters. Each selected group must have at least one usable character. If you exclude all the symbols in your list, allow a symbol or turn symbols off. Across all groups, at least two different characters must remain.</p>
+
+<h3>Why do different names give the same number?</h3>
+<p>Several letters share each phone key. Passmin uses A–Z and ignores spaces, digits, and punctuation. Keypad values are memory cues. They can’t uniquely identify an account.</p>
+
+<h3>What happens after 30 days?</h3>
+<p>The trial ends without a charge. You get one free copy per day across all three generator modes. Only successful copies count. The limit resets at local midnight. Generating and revealing results and copying converter values remain unlimited.</p>
+
+<h3>Can I paste the same password twice?</h3>
+<p>Yes. You can paste it as often as needed before Passmin clears its copy after 30 seconds. A second copy on the same day requires Pro, even for the same password.</p>
+
+<h3>How do I restore or manage Pro?</h3>
+<p>Use the same Apple Account you used for the purchase to restore access. You can <a href="https://apps.apple.com/account/subscriptions">manage your yearly subscription through Apple</a>. The lifetime purchase has no renewal. See the <a href="../terms/index.html">terms of use</a>.</p>
+</main>
+<footer class="site">
+  <a href="https://github.com/iliaross">© 2026 Ilia Ross</a>
+</footer>
+</body>
+</html>
